@@ -16,7 +16,9 @@ David Bachiller ·
 [Nigel Byott](https://experts.exeter.ac.uk/2182-nigel-byott)
 
 ##### C
+
 [Giovanna Carnovale](https://www.math.unipd.it/~carnoval/) · 
+Rosa Cascella · 
 Ferran Cedó · 
 [Edwin Clark](http://shell.cas.usf.edu/~wclark/) · 
 [Ilaria Colazzo](https://www.ilariacolazzo.info/)  
