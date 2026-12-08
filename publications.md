@@ -2,6 +2,7 @@
 
 ##### Preprints
 
+* [A note on IYB groups](https://arxiv.org/abs/2612.11565) (with R. Cascella). GAP code DOI: [10.5281/zenodo.24935831](https://doi.org/10.5281/zenodo.24935831). 
 * [Higher Fomin-Kirillov algebras are infinite-dimensional](http://arxiv.org/abs/2610.10144) (with N. Andruskiewitsch, I. Angiono, I. Heckenberger, S. Lentner, C.
   Reiher).
 * [The Köthe conjecture via point modules](http://arxiv.org/abs/2609.15080) (with B. Greenfeld, B. King).
