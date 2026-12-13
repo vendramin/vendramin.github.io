@@ -1,0 +1,51 @@
+## Some mathematical notes
+
+Here are some short notes about nice topics. Please, send me an email if you
+have comments or corrections. 
+
+### Non-commutative ring theory
+
+* [The Andrunakievič–Rjabuhin theorem](blurbs/andrunakevic_rjabuhin.pdf).
+  Every nonzero reduced ring is a subdirect product of domains.
+  A short proof using annihilators and Zorn's lemma, with examples
+  and exercises.
+* [A short proof of Wedderburn's theorem](blurbs/wedderburn.pdf).
+  Every finite-dimensional simple algebra is isomorphic to a
+  matrix algebra over a division algebra.
+  Henderson's proof of Wedderburn's theorem and Nicholson's
+  proof of the Artin–Wedderburn theorem, using minimal left
+  ideals and idempotents. With exercises.
+
+### Group algebras and Kaplansky's conjectures
+
+* [Bi-orderable groups](blurbs/biorderable.pdf).
+  An abelian group is bi-orderable if and only if it is torsion-free.
+  A friendly introduction to bi-orderable groups, including a proof
+  of Levi's theorem and applications to zero divisors, units and
+  the Jacobson radical of group algebras.
+* [Left-orderable groups](blurbs/left.pdf).
+  The group algebra of a left-orderable group over a field has
+  no zero divisors and admits only trivial units.
+  An introduction to left-orderable groups, with a criterion
+  for left-orderability and applications to Kaplansky's conjectures.
+* [Groups with the unique product property](blurbs/up.pdf).
+  Does every torsion-free group have the unique product property?
+  Promislow's celebrated example shows that the answer is no.
+  A proof of Strojnowski's theorem, with applications to units
+  in group algebras and a short introduction to diffuse groups.
+
+### Group theory
+
+* [Kolchin's theorem](blurbs/kolchin.pdf).
+  A group of unipotent matrices can be simultaneously triangularized.
+  An elementary proof using Wedderburn's theorem on nilpotent
+  algebras, avoiding the use of algebraic groups.
+  With exercises and a connection to Sylow's theorems.
+
+### Commutative algebra and number theory
+
+* [Convex sets and sums of squares](blurbs/convex.pdf).
+  What do lattice points in a ball have to do with sums of squares?
+  We use Minkowski's theorem to prove Fermat's two-square theorem
+  and Lagrange's four-square theorem. With historical remarks
+  and exercises on sums of three squares and triangular numbers.
