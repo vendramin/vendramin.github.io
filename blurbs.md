@@ -5,16 +5,21 @@ have comments or corrections.
 
 ### Non-commutative ring theory
 
-* [The Andrunakievič–Rjabuhin theorem](blurbs/andrunakevic_rjabuhin.pdf).
-  Every nonzero reduced ring is a subdirect product of domains.
-  A short proof using annihilators and Zorn's lemma, with examples
-  and exercises.
 * [A short proof of Wedderburn's theorem](blurbs/wedderburn.pdf).
   Every finite-dimensional simple algebra is isomorphic to a
   matrix algebra over a division algebra.
   Henderson's proof of Wedderburn's theorem and Nicholson's
   proof of the Artin–Wedderburn theorem, using minimal left
   ideals and idempotents. With exercises.
+* [The Andrunakievič–Rjabuhin theorem](blurbs/andrunakevic_rjabuhin.pdf).
+  Every nonzero reduced ring is a subdirect product of domains.
+  A short proof using annihilators and Zorn's lemma, with examples
+  and exercises.
+* [The Skolem–Noether theorem](blurbs/skolem_noether.pdf).
+  What do the automorphisms of a matrix algebra look like?
+  An elementary proof that every automorphism of a
+  finite-dimensional central simple algebra is inner,
+  using the algebra of multipliers.
 
 ### Group algebras and Kaplansky's conjectures
 
@@ -49,3 +54,9 @@ have comments or corrections.
   We use Minkowski's theorem to prove Fermat's two-square theorem
   and Lagrange's four-square theorem. With historical remarks
   and exercises on sums of three squares and triangular numbers.
+* [Hilbert's weak Nullstellensatz](blurbs/hilbert.pdf).
+  What do the maximal ideals of $\mathbb{C}[X_1,\dots,X_n]$
+  look like? An elementary proof of Hilbert's weak Nullstellensatz
+  using fields of fractions and a nice application of linear
+  algebra involving countable and uncountable sets.
+  With exercises.
