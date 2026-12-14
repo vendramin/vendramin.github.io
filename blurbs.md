@@ -92,6 +92,10 @@ have comments or corrections.
 
 ### Commutative algebra and number theory
 
+* [Akizuki's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/akizuki.pdf).
+  Every commutative artinian ring with identity is
+  noetherian. An elementary proof using finitely
+  generated modules and linear algebra, with exercises.
 * [Convex sets and sums of squares](https://raw.githubusercontent.com/vendramin/blurbs/main/convex.pdf).
   What do lattice points in a ball have to do with sums of squares?
   We use Minkowski's theorem to prove Fermat's two-square theorem
