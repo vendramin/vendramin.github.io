@@ -73,6 +73,11 @@ have comments or corrections.
   For which positive integers $n$ is every group of order
   $n$ cyclic? An elementary proof that these are precisely
   the integers relatively prime to their Euler totient.
+* [Herstein's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/herstein.pdf).
+  A finite group with an abelian maximal subgroup is
+  solvable. The proof uses Frobenius' theorem and
+  fixed-point-free automorphisms. As an application,
+  we study finite groups of the form $G=ABA$.
 * [Hurwitz's theorem on sums of squares](https://raw.githubusercontent.com/vendramin/blurbs/main/hurwitz.pdf).
   A proof of Hurwitz's theorem on sums of squares using
   the representation theory of finite groups, with an
