@@ -73,6 +73,10 @@ have comments or corrections.
   For which positive integers $n$ is every group of order
   $n$ cyclic? An elementary proof that these are precisely
   the integers relatively prime to their Euler totient.
+* [Irreducible characters of dihedral groups](https://raw.githubusercontent.com/vendramin/blurbs/main/dihedral.pdf).
+  An explicit construction of the irreducible complex
+  representations of dihedral groups and their character
+  tables, with exercises.
 * [Herstein's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/herstein.pdf).
   A finite group with an abelian maximal subgroup is
   solvable. The proof uses Frobenius' theorem and
