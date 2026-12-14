@@ -15,6 +15,11 @@ have comments or corrections.
   Every nonzero reduced ring is a subdirect product of domains.
   A short proof using annihilators and Zorn's lemma, with examples
   and exercises.
+* [Dedekind-finite rings](blurbs/dedekind.pdf).
+  Basic properties of Dedekind-finite rings and modules,
+  with exercises. An elementary proof of Kaplansky's theorem
+  that an element with more than one right inverse has
+  infinitely many right inverses.
 * [The Skolem–Noether theorem](blurbs/skolem_noether.pdf).
   What do the automorphisms of a matrix algebra look like?
   An elementary proof that every automorphism of a
@@ -28,6 +33,11 @@ have comments or corrections.
   A friendly introduction to bi-orderable groups, including a proof
   of Levi's theorem and applications to zero divisors, units and
   the Jacobson radical of group algebras.
+* [Gardam's theorem](blurbs/gardam.pdf).
+  Are all units of the group algebra of a torsion-free
+  group trivial? We use GAP to verify Gardam's
+  counterexample to Kaplansky's unit conjecture
+  in characteristic two. 
 * [Left-orderable groups](blurbs/left.pdf).
   The group algebra of a left-orderable group over a field has
   no zero divisors and admits only trivial units.
