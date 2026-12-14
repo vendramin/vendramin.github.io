@@ -46,6 +46,12 @@ have comments or corrections.
   An elementary proof using Wedderburn's theorem on nilpotent
   algebras, avoiding the use of algebraic groups.
   With exercises and a connection to Sylow's theorems.
+* [Landau's theorem](blurbs/landau.pdf).
+  Can we bound the order of a finite group in terms of
+  the number of its conjugacy classes?
+  An elementary proof of Landau's theorem using the class
+  equation and a little number theory, with some
+  classification results and an explicit bound due to Newman.
 
 ### Commutative algebra and number theory
 
