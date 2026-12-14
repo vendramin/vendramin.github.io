@@ -19,6 +19,11 @@ have comments or corrections.
   with exercises. An elementary proof of Kaplansky's theorem
   that an element with more than one right inverse has
   infinitely many right inverses.
+* [Gustafson's theorem and Schur's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/schur.pdf).
+  How many linearly independent complex matrices of a
+  given size can commute pairwise?
+  A representation-theoretic proof of Schur's theorem
+  following an argument of Gustafson, with exercises.
 * [The Skolem–Noether theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/skolem_noether.pdf).
   What do the automorphisms of a matrix algebra look like?
   An elementary proof that every automorphism of a
