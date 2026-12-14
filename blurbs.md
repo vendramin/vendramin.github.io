@@ -28,6 +28,11 @@ have comments or corrections.
   given size can commute pairwise?
   A representation-theoretic proof of Schur's theorem
   following an argument of Gustafson, with exercises.
+* [Jacobson's commutativity theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/jacobson.pdf).
+  A ring in which every element is equal to some
+  higher power of itself is commutative.
+  A proof using Jacobson's density theorem and
+  Wedderburn's theorem on finite division rings.
 * [The Skolem–Noether theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/skolem_noether.pdf).
   What do the automorphisms of a matrix algebra look like?
   An elementary proof that every automorphism of a
