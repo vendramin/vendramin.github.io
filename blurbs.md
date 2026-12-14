@@ -54,6 +54,11 @@ have comments or corrections.
   For which positive integers $n$ is every group of order
   $n$ cyclic? An elementary proof that these are precisely
   the integers relatively prime to their Euler totient.
+* [Hurwitz's theorem on sums of squares](https://raw.githubusercontent.com/vendramin/blurbs/main/hurwitz.pdf).
+  A proof of Hurwitz's theorem on sums of squares using
+  the representation theory of finite groups, with an
+  application to the existence of cross products in
+  dimensions three and seven.
 * [Kolchin's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/kolchin.pdf).
   A group of unipotent matrices can be simultaneously triangularized.
   An elementary proof using Wedderburn's theorem on nilpotent
