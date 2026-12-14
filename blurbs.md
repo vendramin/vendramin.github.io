@@ -5,22 +5,21 @@ have comments or corrections.
 
 ### Non-commutative ring theory
 
-* [A short proof of Wedderburn's theorem](blurbs/wedderburn.pdf).
+* [A short proof of Wedderburn's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/wedderburn.pdf).
   Every finite-dimensional simple algebra is isomorphic to a
   matrix algebra over a division algebra.
   Henderson's proof of Wedderburn's theorem and Nicholson's
   proof of the Artin–Wedderburn theorem, using minimal left
-  ideals and idempotents. With exercises.
-* [The Andrunakievič–Rjabuhin theorem](blurbs/andrunakevic_rjabuhin.pdf).
+  ideals and idempotents. 
+* [The Andrunakievič–Rjabuhin theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/andrunakevic_rjabuhin.pdf).
   Every nonzero reduced ring is a subdirect product of domains.
-  A short proof using annihilators and Zorn's lemma, with examples
-  and exercises.
-* [Dedekind-finite rings](blurbs/dedekind.pdf).
+  A short proof using annihilators and Zorn's lemma, with examples.
+* [Dedekind-finite rings](https://raw.githubusercontent.com/vendramin/blurbs/main/dedekind.pdf).
   Basic properties of Dedekind-finite rings and modules,
   with exercises. An elementary proof of Kaplansky's theorem
   that an element with more than one right inverse has
   infinitely many right inverses.
-* [The Skolem–Noether theorem](blurbs/skolem_noether.pdf).
+* [The Skolem–Noether theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/skolem_noether.pdf).
   What do the automorphisms of a matrix algebra look like?
   An elementary proof that every automorphism of a
   finite-dimensional central simple algebra is inner,
@@ -28,22 +27,22 @@ have comments or corrections.
 
 ### Group algebras and Kaplansky's conjectures
 
-* [Bi-orderable groups](blurbs/biorderable.pdf).
+* [Bi-orderable groups](https://raw.githubusercontent.com/vendramin/blurbs/main/biorderable.pdf).
   An abelian group is bi-orderable if and only if it is torsion-free.
   A friendly introduction to bi-orderable groups, including a proof
   of Levi's theorem and applications to zero divisors, units and
   the Jacobson radical of group algebras.
-* [Gardam's theorem](blurbs/gardam.pdf).
+* [Gardam's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/gardam.pdf).
   Are all units of the group algebra of a torsion-free
   group trivial? We use GAP to verify Gardam's
   counterexample to Kaplansky's unit conjecture
   in characteristic two. 
-* [Left-orderable groups](blurbs/left.pdf).
+* [Left-orderable groups](https://raw.githubusercontent.com/vendramin/blurbs/main/left.pdf).
   The group algebra of a left-orderable group over a field has
   no zero divisors and admits only trivial units.
   An introduction to left-orderable groups, with a criterion
   for left-orderability and applications to Kaplansky's conjectures.
-* [Groups with the unique product property](blurbs/up.pdf).
+* [Groups with the unique product property](https://raw.githubusercontent.com/vendramin/blurbs/main/up.pdf).
   Does every torsion-free group have the unique product property?
   Promislow's celebrated example shows that the answer is no.
   A proof of Strojnowski's theorem, with applications to units
@@ -51,12 +50,16 @@ have comments or corrections.
 
 ### Group theory
 
-* [Kolchin's theorem](blurbs/kolchin.pdf).
+* [Burnside's theorem on cyclic numbers](https://raw.githubusercontent.com/vendramin/blurbs/main/cyclic.pdf).
+  For which positive integers $n$ is every group of order
+  $n$ cyclic? An elementary proof that these are precisely
+  the integers relatively prime to their Euler totient.
+* [Kolchin's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/kolchin.pdf).
   A group of unipotent matrices can be simultaneously triangularized.
   An elementary proof using Wedderburn's theorem on nilpotent
   algebras, avoiding the use of algebraic groups.
-  With exercises and a connection to Sylow's theorems.
-* [Landau's theorem](blurbs/landau.pdf).
+  With a connection to Sylow's theorems.
+* [Landau's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/landau.pdf).
   Can we bound the order of a finite group in terms of
   the number of its conjugacy classes?
   An elementary proof of Landau's theorem using the class
@@ -65,14 +68,13 @@ have comments or corrections.
 
 ### Commutative algebra and number theory
 
-* [Convex sets and sums of squares](blurbs/convex.pdf).
+* [Convex sets and sums of squares](https://raw.githubusercontent.com/vendramin/blurbs/main/convex.pdf).
   What do lattice points in a ball have to do with sums of squares?
   We use Minkowski's theorem to prove Fermat's two-square theorem
   and Lagrange's four-square theorem. With historical remarks
   and exercises on sums of three squares and triangular numbers.
-* [Hilbert's weak Nullstellensatz](blurbs/hilbert.pdf).
+* [Hilbert's weak Nullstellensatz](https://raw.githubusercontent.com/vendramin/blurbs/main/hilbert.pdf).
   What do the maximal ideals of $\mathbb{C}[X_1,\dots,X_n]$
   look like? An elementary proof of Hilbert's weak Nullstellensatz
   using fields of fractions and a nice application of linear
   algebra involving countable and uncountable sets.
-  With exercises.
