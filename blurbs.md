@@ -1,7 +1,7 @@
 ## Some mathematical notes
 
-Here are some short notes about nice topics. Please, send me an email if you
-have comments or corrections. 
+Short notes on topics I have enjoyed learning about. Please send me an email
+if you have comments or corrections. 
 
 ### Non-commutative ring theory
 
@@ -58,7 +58,7 @@ have comments or corrections.
   for left-orderability and applications to Kaplansky's conjectures.
 * [Groups with the unique product property](https://raw.githubusercontent.com/vendramin/blurbs/main/up.pdf).
   Does every torsion-free group have the unique product property?
-  Promislow's celebrated example shows that the answer is no.
+  Promislow's celebrated example shows that the answr is no.
   A proof of Strojnowski's theorem, with applications to units
   in group algebras and a short introduction to diffuse groups.
 * [Passman's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/passman.pdf).
