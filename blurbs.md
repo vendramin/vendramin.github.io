@@ -19,6 +19,10 @@ have comments or corrections.
   with exercises. An elementary proof of Kaplansky's theorem
   that an element with more than one right inverse has
   infinitely many right inverses.
+* [Frobenius's theorem on real division algebras](https://raw.githubusercontent.com/vendramin/blurbs/main/frobenius.pdf).
+  An elementary proof that the only finite-dimensional
+  associative real division algebras are the real numbers,
+  the complex numbers and the real quaternions.
 * [Gustafson's theorem and Schur's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/schur.pdf).
   How many linearly independent complex matrices of a
   given size can commute pairwise?
