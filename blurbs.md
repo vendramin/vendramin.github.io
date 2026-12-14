@@ -1,7 +1,8 @@
 ## Some mathematical notes
 
-Short notes on topics I have enjoyed learning about. Please send me an email
-if you have comments or corrections. 
+Short notes on topics I have enjoyed learning about.  The LaTeX sources are
+available on [GitHub](https://github.com/vendramin/blurbs).  Comments and
+corrections are welcome, by email or as a GitHub issue.
 
 ### Non-commutative ring theory
 
