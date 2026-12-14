@@ -56,6 +56,11 @@ have comments or corrections.
   Promislow's celebrated example shows that the answer is no.
   A proof of Strojnowski's theorem, with applications to units
   in group algebras and a short introduction to diffuse groups.
+* [Passman's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/passman.pdf).
+  On the relationship between units, zero divisors,
+  nilpotent elements and the Jacobson radical of group
+  algebras. Includes proofs of Connell's characterizations
+  of prime and artinian group algebras. 
 
 ### Group theory
 
