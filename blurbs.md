@@ -66,6 +66,11 @@ if you have comments or corrections.
   nilpotent elements and the Jacobson radical of group
   algebras. Includes proofs of Connell's characterizations
   of prime and artinian group algebras. 
+* [An analytic proof of Rickart's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/rickart.pdf).
+  Why does the Jacobson radical of the complex group algebra
+  vanish even when the group is infinite? We give a proof
+  using complex analysis and deduce the result for real
+  group algebras using Nakayama's lemma.
 
 ### Group theory
 
@@ -77,6 +82,11 @@ if you have comments or corrections.
   An explicit construction of the irreducible complex
   representations of dihedral groups and their character
   tables, with exercises.
+* [Fourier analysis on finite groups](https://raw.githubusercontent.com/vendramin/blurbs/main/fourier.pdf).
+  The Fourier transform on finite groups, with applications to
+  Cayley graphs and the uncertainty principle. We also use it to
+  prove a theorem of Darboux on the polygons obtained by repeatedly
+  joining the midpoints of consecutive sides.
 * [Herstein's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/herstein.pdf).
   A finite group with an abelian maximal subgroup is
   solvable. The proof uses Frobenius' theorem and
