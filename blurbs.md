@@ -114,6 +114,11 @@ corrections are welcome, by email or as a GitHub issue.
   An elementary proof of Landau's theorem using the class
   equation and a little number theory, with some
   classification results and an explicit bound due to Newman.
+* [Scorza's theorem on coset representatives](https://raw.githubusercontent.com/vendramin/blurbs/main/scorza.pdf).
+  Can the same elements represent both the left and the right
+  cosets of a subgroup of a finite group? We use double cosets
+  to prove Scorza's generalization of Miller's theorem to two
+  subgroups of the same index.
 
 ### Commutative algebra and number theory
 
