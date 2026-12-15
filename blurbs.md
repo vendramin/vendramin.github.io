@@ -12,7 +12,7 @@ corrections are welcome, by email or as a GitHub issue.
   Henderson's proof of Wedderburn's theorem and Nicholson's
   proof of the Artin–Wedderburn theorem, using minimal left
   ideals and idempotents. 
-* [The Andrunakievič–Rjabuhin theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/andrunakevic_rjabuhin.pdf).
+* [The Andrunakievič–Rjabuhin theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/andrunakievic_rjabuhin.pdf).
   Every nonzero reduced ring is a subdirect product of domains.
   A short proof using annihilators and Zorn's lemma, with examples.
 * [Dedekind-finite rings](https://raw.githubusercontent.com/vendramin/blurbs/main/dedekind.pdf).
