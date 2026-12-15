@@ -79,6 +79,11 @@ corrections are welcome, by email or as a GitHub issue.
   For which positive integers $n$ is every group of order
   $n$ cyclic? An elementary proof that these are precisely
   the integers relatively prime to their Euler totient.
+* [The Chermak–Delgado subgroup](https://raw.githubusercontent.com/vendramin/blurbs/main/chermak_delgado.pdf).
+  If a finite group has an abelian subgroup of index $n$, it has
+  a characteristic abelian subgroup of index at most $n^2$.
+  We prove this result and use Wielandt's zipper lemma to show
+  that every member of the Chermak–Delgado lattice is subnormal.
 * [Irreducible characters of dihedral groups](https://raw.githubusercontent.com/vendramin/blurbs/main/dihedral.pdf).
   An explicit construction of the irreducible complex
   representations of dihedral groups and their character
