@@ -59,6 +59,10 @@ corrections are welcome, by email or as a GitHub issue.
   group trivial? We use GAP to verify Gardam's
   counterexample to Kaplansky's unit conjecture
   in characteristic two. 
+* [Itô's factorization theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/ito.pdf).
+  What can we say about a group that is the product of two abelian
+  subgroups? We prove Itô's theorem: 
+  every such group is metabelian. We also discuss related results
 * [Left-orderable groups](https://raw.githubusercontent.com/vendramin/blurbs/main/left.pdf).
   The group algebra of a left-orderable group over a field has
   no zero divisors and admits only trivial units.
