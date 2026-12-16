@@ -34,6 +34,13 @@ corrections are welcome, by email or as a GitHub issue.
   higher power of itself is commutative.
   A proof using Jacobson's density theorem and
   Wedderburn's theorem on finite division rings.
+* [Modules over a matrix algebra](https://raw.githubusercontent.com/vendramin/blurbs/main/modules.pdf).
+  Can two non-isomorphic rings have equivalent categories of modules?
+  We prove that
+  the categories of $M_n(K)$-modules and $K$-vector spaces are
+  equivalent. As an application, we obtain a short proof of a
+  special case of the Skolem--Noether theorem. 
+  Several applications are presented as exercises, with hints.
 * [The Skolem–Noether theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/skolem_noether.pdf).
   What do the automorphisms of a matrix algebra look like?
   An elementary proof that every automorphism of a
