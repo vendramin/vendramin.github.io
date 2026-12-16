@@ -126,6 +126,10 @@ corrections are welcome, by email or as a GitHub issue.
   cosets of a subgroup of a finite group? We use double cosets
   to prove Scorza's generalization of Miller's theorem to two
   subgroups of the same index.
+* [Wall's theorem on maximal subgroups](https://raw.githubusercontent.com/vendramin/blurbs/main/wall.pdf).
+  A finite solvable group has fewer maximal subgroups than
+  elements. A character-theoretic proof using Ore's theorem,
+  with examples in Magma and exercises on the case of equality.
 
 ### Commutative algebra and number theory
 
