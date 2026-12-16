@@ -82,6 +82,10 @@ corrections are welcome, by email or as a GitHub issue.
 
 ### Group theory
 
+* [Bounds for the number of conjugacy classes](https://raw.githubusercontent.com/vendramin/blurbs/main/conjugacy.pdf).
+  How large can a finite solvable group of given derived length be
+  if we know its number of conjugacy classes? We give elementary
+  proofs of inequalities of Gallagher and Bertram. 
 * [Burnside's theorem on cyclic numbers](https://raw.githubusercontent.com/vendramin/blurbs/main/cyclic.pdf).
   For which positive integers $n$ is every group of order
   $n$ cyclic? An elementary proof that these are precisely
