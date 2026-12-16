@@ -138,6 +138,11 @@ corrections are welcome, by email or as a GitHub issue.
   A finite solvable group has fewer maximal subgroups than
   elements. A character-theoretic proof using Ore's theorem,
   with examples in Magma and exercises on the case of equality.
+* [Subnormality and Wielandt's zipper theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/zipper.pdf).
+  An introduction to subnormality in finite groups.
+  We prove Wielandt's lattice and zipper theorems and use
+  the latter to show that a subgroup permutable with each
+  of its conjugates is subnormal. 
 
 ### Commutative algebra and number theory
 
