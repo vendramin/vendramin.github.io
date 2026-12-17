@@ -118,6 +118,11 @@ corrections are welcome, by email or as a GitHub issue.
   Hall's characterization of finite solvable groups and the existence and
   conjugacy of Hall subgroups.  Includes a proof of Wielandt's solvability
   theorem.
+* [Orders of automorphisms of finite groups](https://raw.githubusercontent.com/vendramin/blurbs/main/horosevskii.pdf).
+  How large can the order of an automorphism of a finite group be?
+  We prove a sharp bound due to Horosevskii using theorems of
+  Zenkov and Lucchini. We also prove Brodkey's theorem on
+  intersections of abelian Sylow subgroups.
 * [Kolchin's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/kolchin.pdf).
   A group of unipotent matrices can be simultaneously triangularized.
   An elementary proof using Wedderburn's theorem on nilpotent
