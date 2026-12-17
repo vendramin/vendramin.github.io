@@ -109,6 +109,10 @@ corrections are welcome, by email or as a GitHub issue.
   Cayley graphs and the uncertainty principle. We also use it to
   prove a theorem of Darboux on the polygons obtained by repeatedly
   joining the midpoints of consecutive sides.
+* [Hall's theorems on solvable groups](https://raw.githubusercontent.com/vendramin/blurbs/main/hall.pdf).
+  Hall's characterization of finite solvable groups and the existence and
+  conjugacy of Hall subgroups.  Includes a proof of Wielandt's solvability
+  theorem.
 * [Kolchin's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/kolchin.pdf).
   A group of unipotent matrices can be simultaneously triangularized.
   An elementary proof using Wedderburn's theorem on nilpotent
