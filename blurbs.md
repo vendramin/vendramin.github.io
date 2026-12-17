@@ -142,6 +142,10 @@ corrections are welcome, by email or as a GitHub issue.
   A normal subgroup of a finite group whose order and index are coprime admits
   a complement, and any two complements are conjugate. A proof using 1-cocycles
   and elementary group theory. 
+* [The transfer map and Schur's commutator theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/transfer.pdf).
+  An introduction to the transfer homomorphism and some of its applications,
+  including Schur's theorem on the finiteness of the commutator subgroup of a
+  group whose center has finite index.
 * [Wall's theorem on maximal subgroups](https://raw.githubusercontent.com/vendramin/blurbs/main/wall.pdf).
   A finite solvable group has fewer maximal subgroups than elements. A
   character-theoretic proof using Ore's theorem. 
