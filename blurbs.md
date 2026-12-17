@@ -91,6 +91,11 @@ corrections are welcome, by email or as a GitHub issue.
   a finite solvable group is normal. Includes results
   on the indices of maximal subgroups and an application
   to super-solvable groups.
+* [Burnside's normal $p$-complement theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/burnside.pdf).
+  A proof using the transfer map, with applications to finite
+  simple groups and groups with cyclic Sylow subgroups.
+  In particular, every such group with cyclic Sylow subgroups
+  is metacyclic.
 * [The Chermak–Delgado subgroup](https://raw.githubusercontent.com/vendramin/blurbs/main/chermak_delgado.pdf).
   If a finite group has an abelian subgroup of index $n$, it has
   a characteristic abelian subgroup of index at most $n^2$.
@@ -123,6 +128,11 @@ corrections are welcome, by email or as a GitHub issue.
   We prove a sharp bound due to Horosevskii using theorems of
   Zenkov and Lucchini. We also prove Brodkey's theorem on
   intersections of abelian Sylow subgroups.
+* [Isaacs' theorem on orbits of automorphism groups](https://raw.githubusercontent.com/vendramin/blurbs/main/isaacs.pdf).
+  An elementary divisibility theorem of Isaacs, based on an
+  observation of Deaconescu and Walls. Applications to conjugacy
+  classes, necklaces, bracelets and irreducible factors of
+  polynomials over finite fields.
 * [Kolchin's theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/kolchin.pdf).
   A group of unipotent matrices can be simultaneously triangularized.
   An elementary proof using Wedderburn's theorem on nilpotent
