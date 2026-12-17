@@ -8,6 +8,8 @@ corrections are welcome, by email or as a GitHub issue.
 
 * [The Andrunakievič–Rjabuhin theorem](https://raw.githubusercontent.com/vendramin/blurbs/main/andrunakievic_rjabuhin.pdf).
   Every nonzero reduced ring is a subdirect product of domains.
+  We follow a short proof due to Klein, based on annihilators
+  and Zorn's lemma.
 * [Dedekind-finite rings](https://raw.githubusercontent.com/vendramin/blurbs/main/dedekind.pdf).
   Basic properties of Dedekind-finite rings and modules.  An elementary proof
   of Kaplansky's theorem that an element with more than one right inverse has
