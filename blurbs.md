@@ -86,6 +86,11 @@ corrections are welcome, by email or as a GitHub issue.
   An elementary characterization of finite nilpotent groups
   in terms of the orders of products of elements of coprime
   orders, with a short introduction to nilpotent groups.
+* [Berkovich's theorem on subgroups of minimal index](https://raw.githubusercontent.com/vendramin/blurbs/main/berkovich.pdf).
+  Every proper subgroup of smallest possible index in
+  a finite solvable group is normal. Includes results
+  on the indices of maximal subgroups and an application
+  to super-solvable groups.
 * [The Chermak–Delgado subgroup](https://raw.githubusercontent.com/vendramin/blurbs/main/chermak_delgado.pdf).
   If a finite group has an abelian subgroup of index $n$, it has
   a characteristic abelian subgroup of index at most $n^2$.
